@@ -3,25 +3,67 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Menús</title>
+  <title>Creador de Menús</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+<body>
+  <header class="border-bottom">
+    <div class="titulo-bloque">
+      <h1>Creador de Menús</h1>
+      <p class="subtitulo">Elige tu plato principal, postre y bebida y guarda tu selección</p>
+    </div>
 
-<header class="cabezera">
-
-    <h1>Creador de Menús</h1>
-    <div class="menus">
-        <button id="btn-aleatorio" type="button">Aleatorio</button>
+    <div class="barra-botones">
       <button id="btn-otras-opciones" type="button">Otras opciones</button>
       <button id="btn-guardar-menu" type="button">Guardar menú</button>
       <button id="btn-borrar-menu" type="button">Borrar menú</button>
-      
     </div>
   </header>
 
-<body>
-  
+  <p id="mensaje-estado" role="status" aria-live="polite"></p>
 
+  <main class="contenedor">
+    <section class="carta">
+      <h2>Carta</h2>
+
+      <section class="categoria">
+        <h3>Platos principales</h3>
+        <div id="grid-principal" class="grid-platos"></div>
+      </section>
+
+      <section class="categoria">
+        <h3>Postres</h3>
+        <div id="grid-postre" class="grid-platos"></div>
+      </section>
+
+      <section class="categoria">
+        <h3>Bebidas</h3>
+        <div id="grid-bebida" class="grid-platos"></div>
+      </section>
+    </section>
+
+    <aside class="mi-menu">
+      <div class="menu-cabecera">
+        <h2>Mi menú</h2>
+        <span id="contador-menu">0/3</span>
+      </div>
+
+      <div class="espacio-menu">
+        <h3>Plato principal</h3>
+        <div id="espacio-principal"></div>
+      </div>
+
+      <div class="espacio-menu">
+        <h3>Postre</h3>
+        <div id="espacio-postre"></div>
+      </div>
+
+      <div class="espacio-menu">
+        <h3>Bebida</h3>
+        <div id="espacio-bebida"></div>
+      </div>
+    </aside>
+  </main>
 
   <script type="module" src="js/script.js"></script>
 </body>
